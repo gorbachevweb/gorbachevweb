@@ -5,7 +5,7 @@ Frontend-разработчик. Пишу на **React + TypeScript**, испо�
 
 ## Основной проект
 
-### [warehouse-positions-app](https://github.com/gorbachewweb/warehouse-positions-app)
+### [warehouse-positions-app](https://github.com/gorbachevweb/warehouse-positions-app)
 Локальное веб-приложение для складского учёта: номенклатура, адреса паллет, история движения количества, поиск и фильтрация, экспорт в Excel.
 
 - **Клиент:** React 19, TypeScript, Redux Toolkit, Axios, Vite
